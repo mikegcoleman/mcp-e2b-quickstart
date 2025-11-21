@@ -1,0 +1,12 @@
+{
+  "name": "mcp-e2b-quickstart",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "e2b": "^2.7.0"
+  }
+}
